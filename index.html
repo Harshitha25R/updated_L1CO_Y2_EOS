@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EOS_L1_CO | Level 1 | Coding</title>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div id="viewport"><main id="stage">
+ <header class="titlebar">
+  <div class="course">Coding</div>
+  <img class="logo" src="img/ulipsu-logo.png" alt="Ulipsu logo">
+ </header>
+
+ <nav class="explorer" aria-label="Assessment progress">
+  <h2>Scenarios</h2>
+  <ol id="fileTree"></ol>
+  <div class="count"><span id="questionCount">18 questions</span>
+   <div class="count-track" id="countTrack" role="progressbar" aria-label="Questions completed" aria-valuemin="0" aria-valuemax="18" aria-valuenow="0"><i id="countFill"></i></div>
+  </div>
+ </nav>
+
+ <section class="editor" id="panel"></section>
+
+ <footer class="bar">
+  <div class="bar-left">
+   <button class="btn quiet" id="helpBtn">Help</button>
+   <button class="btn quiet" id="soundBtn" aria-pressed="false">Sound: Off</button>
+  </div>
+  <div class="console" id="console" role="status" aria-live="polite"></div>
+  <button class="btn run" id="runBtn"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z" fill="currentColor"/></svg><span id="runLabel">Start assessment</span></button>
+ </footer>
+
+ <div class="overlay" id="overlay" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+  <h2 id="dialogTitle"></h2><p id="dialogText"></p><button class="btn run" id="closeDialog">Got it</button>
+ </div></div>
+ <div class="overlay" id="zoom" hidden><div class="zoom-card" role="dialog" aria-modal="true" aria-label="Enlarged code">
+  <img id="zoomImg" alt="Enlarged scenario code blocks"><button class="btn run" id="closeZoom">Back to question</button>
+ </div></div>
+ <audio id="bgm" src="audio/coding-bgm.wav" preload="auto" loop></audio>
+</main></div>
+<script src="js/questions.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
